@@ -1,8 +1,9 @@
 import webbrowser
+from pathlib import Path
 
 base_url = "https://youtu.be/"
 
-with open("data.txt", "r") as f:
+with open(Path(Path(__file__).parent, "links.txt"), "r") as f:
     for line in f.readlines():        
         if not line.strip():
             continue
@@ -13,3 +14,6 @@ with open("data.txt", "r") as f:
         url = base_url + id
         webbrowser.open(url)
         break
+
+
+

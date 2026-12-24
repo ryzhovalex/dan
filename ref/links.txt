@@ -1,13 +1,13 @@
 *Intro to C on Windows | Day 1: Intro to C on Windows - Day 1 | F3ntGDm6hOs
 *Intro to C on Windows | Day 1qa: Intro to C on Windows - Day 1 Q&A | I5fNrmQYeuI
-Intro to C on Windows | Day 2: Intro to C on Windows - Day 2 | KF29ePTqWa4
-Intro to C on Windows | Day 2qa: Intro to C on Windows - Day 2 Q&A | FVDEIXdGBYo
-Intro to C on Windows | Day 3: Intro to C on Windows - Day 3 | T4CjOB0y9nI
-Intro to C on Windows | Day 3qa: Intro to C on Windows - Day 3 Q&A | 20LmZk1hakA
-Intro to C on Windows | Day 4: Intro to C on Windows - Day 4 | 0CB1mYS5wBc
-Intro to C on Windows | Day 4qa: Intro to C on Windows - Day 4 Q&A | Bf3LiCd1O9c
-Intro to C on Windows | Day 5: Intro to C on Windows - Day 5 | Pb19uCFU2EA
-Intro to C on Windows | Day 5qa: Intro to C on Windows - Day 5 Q&A | rFA1SzRCRWc
+*Intro to C on Windows | Day 2: Intro to C on Windows - Day 2 | KF29ePTqWa4
+*Intro to C on Windows | Day 2qa: Intro to C on Windows - Day 2 Q&A | FVDEIXdGBYo
+*Intro to C on Windows | Day 3: Intro to C on Windows - Day 3 | T4CjOB0y9nI
+*Intro to C on Windows | Day 3qa: Intro to C on Windows - Day 3 Q&A | 20LmZk1hakA
+*Intro to C on Windows | Day 4: Intro to C on Windows - Day 4 | 0CB1mYS5wBc
+*Intro to C on Windows | Day 4qa: Intro to C on Windows - Day 4 Q&A | Bf3LiCd1O9c
+*Intro to C on Windows | Day 5: Intro to C on Windows - Day 5 | Pb19uCFU2EA
+*Intro to C on Windows | Day 5qa: Intro to C on Windows - Day 5 Q&A | rFA1SzRCRWc
 Handmade Hero | Day 001: Setting Up the Windows Build | Ee3EtYb8d1o
 Handmade Hero | Day 001qa: Setting Up the Windows Build - Q&A | uxbJo5DDpWY
 Handmade Hero | Day 002: Opening a Win32 Window | 4ROiWonnWGk
@@ -715,5 +715,8 @@ HandmadeCon 2016 | Anatomy and Health for Programmers | 6HtTVb2skWQ
 HandmadeCon 2016 | History of Software Texture Mapping in Games | xn76r0JxqNM
 HandmadeCon 2016 | HandmadeCon 2015 Q&A (Part 1) | RpW3l6_Y0MY
 HandmadeCon 2016 | HandmadeCon 2015 Q&A (Part 2) | _NmfCLssHuI
+
+
+
 
 
