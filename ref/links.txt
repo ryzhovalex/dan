@@ -8,8 +8,8 @@
 *Intro to C on Windows | Day 4qa: Intro to C on Windows - Day 4 Q&A | Bf3LiCd1O9c
 *Intro to C on Windows | Day 5: Intro to C on Windows - Day 5 | Pb19uCFU2EA
 *Intro to C on Windows | Day 5qa: Intro to C on Windows - Day 5 Q&A | rFA1SzRCRWc
-Handmade Hero | Day 001: Setting Up the Windows Build | Ee3EtYb8d1o
-Handmade Hero | Day 001qa: Setting Up the Windows Build - Q&A | uxbJo5DDpWY
+*Handmade Hero | Day 001: Setting Up the Windows Build | Ee3EtYb8d1o
+*Handmade Hero | Day 001qa: Setting Up the Windows Build - Q&A | uxbJo5DDpWY
 Handmade Hero | Day 002: Opening a Win32 Window | 4ROiWonnWGk
 Handmade Hero | Day 002qa: Opening a Win32 Window - Q&A | d003_D-9EnY
 Handmade Hero | Day 003: Allocating a Back Buffer | GAi_nTx1zG8
@@ -715,6 +715,7 @@ HandmadeCon 2016 | Anatomy and Health for Programmers | 6HtTVb2skWQ
 HandmadeCon 2016 | History of Software Texture Mapping in Games | xn76r0JxqNM
 HandmadeCon 2016 | HandmadeCon 2015 Q&A (Part 1) | RpW3l6_Y0MY
 HandmadeCon 2016 | HandmadeCon 2015 Q&A (Part 2) | _NmfCLssHuI
+
 
 
 
