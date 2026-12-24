@@ -1,10 +1,16 @@
 set shell := ["nu", "-c"]
+
 target_name := "dan"
 
-build mode="Debug":
-    cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE={{mode}}
-    cmake --build build
+default: run
 
-run mode="Debug": (build mode)
-    ./build/{{target_name}}.exe
+build mode="debug":
+	scons mode={{mode}}
+
+run mode="debug": (build mode)
+	./bin/{{target_name}}
+
+clean:
+	rm -r bin/ int/
+
 

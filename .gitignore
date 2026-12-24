@@ -1,4 +1,5 @@
-/build/
-/.vs/
-/out/
-/CMakePresets.json
+/.sconsign.dblite
+/bin/
+/int/
+.vs/
+!.vs/launch.vs.json
