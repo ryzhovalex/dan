@@ -1,29 +1,24 @@
 import os
 
 TARGET_NAME = "dan"
-MODES = ["raw", "debug", "release"]
-mode = ARGUMENTS.get("mode", "release")
-print(f"scons mode: {mode}")
+MODES = ["debug"]
+mode = ARGUMENTS.get("mode", "debug")
 if mode not in MODES:
     print("unsupported mode")
     Exit(1)
 
-cxx_flags = ["/std:c++20", "/W4", "/diagnostics:color"]
+cxx_flags = ["/std:c++20", "/diagnostics:color"]
 link_flags = []
-defines = ["WIN32", "_WINDOWS", "UNICODE", "_UNICODE"]
+defines = []
 
 if mode == "debug":
-    # Debug: no optimization, with debug info
     pdb_compile = f"int/{TARGET_NAME}.comp.pdb"
     pdb_link = f"bin/{TARGET_NAME}.pdb"
-    cxx_flags.extend(["/Od", "/Zi", f"/Fd{pdb_compile}"])
-    defines.extend(["_DEBUG"])
-    link_flags.extend(["/DEBUG", f"/PDB:{pdb_link}"])
-elif mode == "release":
-    # Release: full optimization, no debug info
-    cxx_flags.extend(["/O2"])
-    defines.extend(["NDEBUG"])
-    link_flags.extend(["/DEBUG:NONE"])
+    cxx_flags.extend(["/Zi", f"/Fd{pdb_compile}"])
+    link_flags.extend([f"/PDB:{pdb_link}"])
+#elif mode == "release":
+#    cxx_flags.extend(["/O2"])
+#    link_flags.extend(["/DEBUG:NONE"])
 else:
     raise AssertionError
 
